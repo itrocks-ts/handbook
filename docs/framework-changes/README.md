@@ -7,7 +7,7 @@ Read the affected package's README and local instructions, then select the appli
 - Source or tests: [coding conventions](../framework-usage/coding-conventions.md).
 - Markdown: [documentation conventions](documentation/markdown.md).
 - README: [README content](documentation/readme.md).
-- Description or keywords: [package metadata](documentation/package-metadata.md).
+- Package name, description or keywords: [package metadata](documentation/package-metadata.md).
 - Dependency configuration documentation: [dependency documentation](documentation/dependencies.md).
 - Architecture or integration contract: select the relevant [architecture guide](architecture/README.md).
 

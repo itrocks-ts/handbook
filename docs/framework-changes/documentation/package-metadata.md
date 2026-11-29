@@ -3,6 +3,12 @@
 Treat the README opening, `package.json.description` and `keywords` as one documentation surface.
 Review them together whenever the package's responsibility changes.
 
+## Package renames
+
+When renaming an `@itrocks/*` package, update the corresponding GitHub repository description to match
+`package.json.description`. Update the package's name, links and description in the it.rocks catalogue in `../www`,
+relative to the application root. If `../www` cannot be found, tell the developer to update the catalogue.
+
 ## Description
 
 Describe the existing public capability in one phrase, without a trailing full stop.
