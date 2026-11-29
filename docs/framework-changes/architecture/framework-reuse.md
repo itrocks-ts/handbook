@@ -1,6 +1,10 @@
 # Framework reuse and extension
 
-Search existing package names, exports, READMEs and source before creating infrastructure.
+For each reusable capability a feature needs, including those discovered during implementation, check the it.rocks
+catalogue and read the usage guides of matching packages. Use the standard implementation whenever it covers the
+requested behaviour. Extend it at a public extension point when the feature needs additional behaviour. Create a new
+implementation only when you can identify a concrete requirement the available packages and extension points cannot meet.
+
 Reuse the narrowest public contract; import its public entry or exported subpath, never private files.
 
 ## Find the owner

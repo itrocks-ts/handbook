@@ -23,6 +23,9 @@ install them as part of implementing the feature. Wire the feature into the appl
 access rules and requested menu entries in `config.yaml`. Keep machine-specific settings and credentials in
 `local.yaml`, ignored by Git.
 
+When adopting a standard package, follow its integration guide and remove starter placeholders that override
+the requested behaviour the package provides.
+
 ## Menu and action icons
 
 Give new menu blocks and actions a compact SVG icon with a `0 0 24 24` view box. Reuse a matching icon when available
