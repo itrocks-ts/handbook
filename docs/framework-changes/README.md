@@ -23,18 +23,19 @@ The full dependency audit is optional: consider it before a major release or run
 ## Package versioning
 
 When modifying a framework package, update its `package.json` version as soon as the first file is changed.
-Choose the highest level required by the development: patch for fixes or documentation, minor for backwards-compatible
-features, major for breaking changes.
 
-Keep packages at major version `0` while they are in pre-1.0 development. For a breaking change, increment the minor
-version and reset the patch version to zero. For example, bump `0.0.2` to `0.1.0`. Move to `1.0.0` only when explicitly
-requested.
+- Increment the patch number automatically for fixes or documentation changes that preserve compatibility.
+- Increment the minor number automatically for new features or breaking changes, regardless of the current major number.
+- Change the major number only when Baptiste Pillot has explicitly decided on the new major version. If proposing a
+  major change, inform him and wait for his decision before changing the number.
 
 First inspect `git diff HEAD -- package.json` in that package's repository, covering staged and unstaged changes.
-Compare the working version with `HEAD`: if it already contains an increment at the required level or higher, keep it.
+Compare the working version with `HEAD`. Keep an increment at the required level or higher if it follows the rules
+above. If a pending change to the major number has no explicit approval, flag it to Baptiste and leave that version
+entry as found until he decides.
 Otherwise, increment the required component from the `HEAD` version and reset lower components to zero.
 Do not increment again for each file or follow-up change within the same pending development.
 
-Reassess the level when the scope changes. For example, with `1.2.3` at `HEAD`, a fix becomes `1.2.4`; if it grows into
-a backwards-compatible feature, replace that pending version with `1.3.0`. An existing `1.3.0` or `2.0.0` already covers
-a further patch-level change.
+Reassess the level when the scope changes. For example, with `1.2.3` at `HEAD`, a fix becomes `1.2.4`. If it grows into
+a feature or introduces a breaking change, replace that pending version with `1.3.0`. A pending `1.3.0` or an
+explicitly approved `2.0.0` already covers a further patch-level change.
