@@ -39,3 +39,31 @@ Do not increment again for each file or follow-up change within the same pending
 Reassess the level when the scope changes. For example, with `1.2.3` at `HEAD`, a fix becomes `1.2.4`. If it grows into
 a feature or introduces a breaking change, replace that pending version with `1.3.0`. A pending `1.3.0` or an
 explicitly approved `2.0.0` already covers a further patch-level change.
+
+### npm version exclusions
+
+Before assigning a version in a listed series, check the row for that package. This applies even when Baptiste Pillot
+explicitly requests a version listed as excluded, such as `1.0.0`. Start at the higher of the requested version and
+the first release shown for that series, then increment the patch number past any further versions already published
+for the package. Check npm before assigning the version. Previously published numbers stay reserved after removal
+from the registry under the [npm unpublish policy](https://docs.npmjs.com/policies/unpublish/).
+
+| Package                     | Series | Excluded patch numbers | First release |
+| --------------------------- | ------ | ---------------------- | ------------- |
+| `@itrocks/data-path`        | `1.0`  | `0–1`                  | `1.0.2`       |
+| `@itrocks/fastify`          | `1.0`  | `0`                    | `1.0.1`       |
+| `@itrocks/framework`        | `1.0`  | `0–3`                  | `1.0.4`       |
+| `@itrocks/framework`        | `1.3`  | `0`                    | `1.3.1`       |
+| `@itrocks/framework`        | `1.4`  | `0–1`                  | `1.4.2`       |
+| `@itrocks/framework`        | `1.5`  | `0–2`                  | `1.5.3`       |
+| `@itrocks/framework`        | `1.6`  | `0–1`                  | `1.6.2`       |
+| `@itrocks/framework`        | `1.9`  | `0–2`                  | `1.9.3`       |
+| `@itrocks/framework`        | `2.0`  | `0`                    | `2.0.1`       |
+| `@itrocks/framework`        | `3.0`  | `0`                    | `3.0.1`       |
+| `@itrocks/framework`        | `3.1`  | `0`                    | `3.1.1`       |
+| `@itrocks/home`             | `1.0`  | `0, 2–3, 5, 7–11`      | `1.0.12`      |
+| `@itrocks/list-filter`      | `1.0`  | `0–1`                  | `1.0.2`       |
+| `@itrocks/request-response` | `1.0`  | `0`                    | `1.0.1`       |
+
+Once npm confirms publication of the first release shown or a higher patch in the same series, remove that row
+from the handbook. Keep the rows for the package's other series until they reach their own first release.

@@ -35,7 +35,9 @@ For every new `@itrocks/*` package, set the
 Start an unreleased package at `0.0.1`; follow [package versioning](../README.md#package-versioning) for existing packages.
 Use `itrocks-ts/<package>` for the repository and keep the license consistent with `LICENSE`.
 
-- Runtime imports belong in `dependencies`; internal packages use `latest`.
+- Before `1.0.0`, declare every dependency on another `@itrocks/*` package as `latest`, including in
+  `dependencies`, `devDependencies`, `optionalDependencies` and `peerDependencies`.
+- Runtime imports belong in `dependencies`.
 - Build and test tools belong in `devDependencies`; use optional dependencies only for optional integrations.
 - Set `engines.node` to the project baseline for Node.js runtime packages.
 - Declare the public entry with `exports`; browser packages may expose published subpaths.

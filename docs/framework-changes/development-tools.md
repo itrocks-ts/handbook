@@ -21,6 +21,7 @@ The package owns the commands and operational procedures; this guide explains wh
 - **Review packages ready to publish:** use `npx it-publish --dry`. It compares local and registry versions without
   publishing. After completing the intended builds, tests and version changes, use `npx it-publish` when publication
   is requested. It publishes packages whose local version is ahead; it does not build them or change their manifests.
+  After publishing, check whether the release clears a [version exclusion](README.md#npm-version-exclusions).
 - **Review dependency correctness:** ask an agent to run the [dependency audit](../../../dev/docs/dependency-audit.md).
   The procedure uses scripts for inventory and comparisons, then targeted review for ambiguous cases, assets and
   typings. Scripts, temporary configurations and reports belong in `<application-root>/tmp/`.
