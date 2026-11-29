@@ -16,10 +16,10 @@ Reuse the narrowest public contract; import its public entry or exported subpath
 - Dynamic DOM: `build`; navigation/forms/assets: `xtarget`, `form-fetch`, `asset-loader`.
 - Browser extensions: `plugin`; shared UI: `ux-core`, `action-bar`, `notifications`, `table`.
 
-Use `business-pack` as the baseline for domain packages, `action-pack` for actions/views and `crud-pack` for standard
-CRUD.
-Import concrete APIs from their owners. Outside a documented pack, declare runtime owners directly rather than relying
-on transitive dependencies.
+Before adding a dependency, check whether a documented `@itrocks` pack covers the modules you need. Declare the pack
+once for its documented members. Use `@itrocks/business-pack` for domain packages, `@itrocks/action-pack`
+for actions and views, and `@itrocks/crud-pack` for the standard CRUD actions.
+Import concrete APIs from their owners. Declare runtime owners directly when a documented pack does not cover them.
 
 ## Select the extension
 

@@ -8,6 +8,7 @@ Read the affected package's README and local instructions, then select the appli
 - Markdown: [documentation conventions](documentation/markdown.md).
 - README: [README content](documentation/readme.md).
 - Package name, description or keywords: [package metadata](documentation/package-metadata.md).
+- Adding dependencies: [framework reuse and extension](architecture/framework-reuse.md).
 - Dependency configuration documentation: [dependency documentation](documentation/dependencies.md).
 - Architecture or integration contract: select the relevant [architecture guide](architecture/README.md).
 

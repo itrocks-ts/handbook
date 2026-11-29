@@ -48,6 +48,8 @@ inferring placement from position thresholds.
   In an `if`/`else` pair, use braces for both or neither.
 - For empty constructors, keep `{}` on the closing parameter line, including after a multiline parameter list.
 - Leave a blank line after a non-empty class opening brace and before its closing brace.
+- Separate property declarations in business model classes, including classes decorated with `@Store()`, with a blank
+  line. Keep each property's decorators immediately above its declaration.
 
 ```ts
 type Id    = number
