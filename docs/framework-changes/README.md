@@ -4,6 +4,7 @@ Apply [package versioning](#package-versioning) as soon as the first file of a p
 
 Read the affected package's README and local instructions, then select the applicable conventions:
 
+- Stylesheets: [SCSS and assets](architecture/scss-and-assets.md).
 - Source or tests: [coding conventions](../framework-usage/coding-conventions.md).
 - Markdown: [documentation conventions](documentation/markdown.md).
 - README: [README content](documentation/readme.md).

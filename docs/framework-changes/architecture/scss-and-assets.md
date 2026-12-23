@@ -1,5 +1,9 @@
 # SCSS and assets
 
+Author stylesheets in SCSS; CSS files are generated build outputs. Use the `sass` package (Dart Sass),
+matching the reference packages, and compile with `sass --no-source-map`. Declare it as a development dependency.
+Follow [package structure and build](package-structure-and-build.md#layout-by-surface) for source and output locations.
+
 Put shared layout and element defaults in `ux-core`; feature structure, state and icons belong to the package owning
 the corresponding HTML or browser behaviour.
 

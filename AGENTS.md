@@ -11,6 +11,12 @@ If a task spans several categories, read each applicable guide.
 For any front-end change, follow
 [interactive browser verification](docs/framework-changes/architecture/browser-components.md#interactive-browser-verification).
 
+## Final coding review
+
+Once implementation is complete, make a dedicated final pass against the
+[coding conventions](docs/framework-usage/coding-conventions.md). Review and correct only lines changed by the task
+and existing lines directly affected by those changes. Leave unrelated pre-existing code untouched.
+
 ## Commits
 
 - End every application or framework development task with proposed commit messages.
