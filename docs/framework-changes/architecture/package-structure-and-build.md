@@ -5,7 +5,7 @@ per file. Author runtime files in `src/`; never hand-edit generated JS, declarat
 
 ## Layout by surface
 
-- Backend: `src/*.ts` → `cjs/`, with a root export and optional subpaths. Reference: `required`.
+- Backend: `src/*.ts` → `cjs/`, with a root entry point. Reference: `required`.
 - Backend with templates: HTML → `cjs/`; SCSS and assets → `css/`. Reference: `action`.
 - Mixed: backend in `src/`, browser in `src/front/`; browser outputs at package root. Reference: `list`.
 - Browser-only: ES modules published as root subpaths. Reference: `xtarget`.
@@ -40,7 +40,7 @@ Use `itrocks-ts/<package>` for the repository and keep the license consistent wi
 - Runtime imports belong in `dependencies`.
 - Build and test tools belong in `devDependencies`; use optional dependencies only for optional integrations.
 - Set `engines.node` to the project baseline for Node.js runtime packages.
-- Declare the public entry with `exports`; browser packages may expose published subpaths.
+- Follow [package boundaries](package-boundaries.md) for `exports`. Browser packages may expose published subpaths.
 - Use a positive `files` allowlist. Publish only existing files; exclude maps unless deliberately required.
 - Copy HTML and assets explicitly; compile SCSS with `--no-source-map`.
 - For Node tests, use `npm run build && node --test --test-isolation=none test/*.test.js`.

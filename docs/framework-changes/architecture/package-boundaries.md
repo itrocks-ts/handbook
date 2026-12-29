@@ -5,7 +5,8 @@ Domain and reusable infrastructure packages must remain independent of `@itrocks
 The framework binds implementations and starts the application.
 
 - Separate server and browser surfaces. Browser imports must not load Node.js APIs or CommonJS-only modules.
-- Expose named exports through a facade or explicit subpaths.
+- Prefer a single public entry point in `package.json` under `exports`. Export multiple named symbols from
+  that entry point as needed. Keep existing exceptions such as `@itrocks/decorator` and its public subpaths.
 - Reserve side-effect modules such as `build.js` for activation; ordinary API imports must not start servers or
   mutate global registries.
 - Keep declarative routes, menus and other contributions package-local and additive; application overrides belong
