@@ -39,6 +39,7 @@ inferring placement from position thresholds.
 - Declare one variable per statement. Separate preparation, object configuration and the final call or return with
   blank lines when they form distinct steps.
 - Put `{` on the next line for classes, interfaces, functions, methods and constructors.
+  If `)` and `{` would each be alone on consecutive lines, write `) {` on one line.
 - Keep `{` on the control line for conditions, loops, `switch`, `try`, `catch` and `finally`.
 - Put `else`, `catch` and `finally` on a new line after the preceding `}`.
 - An `if` or `else` may omit braces only if the entire line fits within 120 columns and its body is `break`,
@@ -151,6 +152,11 @@ function calculate(
 	options: Options
 ): Promise<Result>
 {
+}
+
+function calculate(
+	input: Input, options: Options
+) {
 }
 ```
 
