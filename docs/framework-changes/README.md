@@ -26,21 +26,21 @@ The full dependency audit is optional: consider it before a major release or run
 
 When modifying a framework package, update its `package.json` version as soon as the first file is changed.
 
-- Increment the patch number automatically for fixes or documentation changes that preserve compatibility.
-- Increment the minor number automatically for new features or breaking changes, regardless of the current major number.
+- Increment the patch number for backwards-compatible changes, including new features, fixes and documentation.
+- Increment the minor number for breaking changes, including in `0.x`. For a substantial backwards-compatible
+  feature, use a minor increment only when Baptiste Pillot explicitly requests it.
 - Change the major number only when Baptiste Pillot has explicitly decided on the new major version. If proposing a
   major change, inform him and wait for his decision before changing the number.
 
 First inspect `git diff HEAD -- package.json` in that package's repository, covering staged and unstaged changes.
-Compare the working version with `HEAD`. Keep an increment at the required level or higher if it follows the rules
-above. If a pending change to the major number has no explicit approval, flag it to Baptiste and leave that version
-entry as found until he decides.
+Compare the working version with `HEAD`. Keep an increment that follows the rules above or a version already
+published for these changes. If a pending change to the major number has no explicit approval, flag it to
+Baptiste and leave that version entry as found until he decides.
 Otherwise, increment the required component from the `HEAD` version and reset lower components to zero.
 Do not increment again for each file or follow-up change within the same pending development.
 
-Reassess the level when the scope changes. For example, with `1.2.3` at `HEAD`, a fix becomes `1.2.4`. If it grows into
-a feature or introduces a breaking change, replace that pending version with `1.3.0`. A pending `1.3.0` or an
-explicitly approved `2.0.0` already covers a further patch-level change.
+Reassess the level when the scope changes. For example, with `1.2.3` at `HEAD`, adding an optional parameter
+that preserves existing behaviour gives `1.2.4`. If the parameter becomes required before release, use `1.3.0`.
 
 ### npm version exclusions
 
