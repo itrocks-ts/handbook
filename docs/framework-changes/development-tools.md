@@ -24,7 +24,7 @@ The package owns the commands and operational procedures; this guide explains wh
   After publishing, check whether the release clears a [version exclusion](README.md#npm-version-exclusions).
 - **Review dependency correctness:** ask an agent to run the [dependency audit](../../../dev/docs/dependency-audit.md).
   The procedure uses scripts for inventory and comparisons, then targeted review for ambiguous cases, assets and
-  typings. Scripts, temporary configurations and reports belong in `<application-root>/tmp/`.
+  typings. Follow the [temporary working files convention](../../AGENTS.md#temporary-working-files).
 
 All commands accept `--help`. Check the [command documentation](../../../dev/README.md#commands) for detailed behaviour.
 

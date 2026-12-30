@@ -11,6 +11,13 @@ If a task spans several categories, read each applicable guide.
 For any front-end change, follow
 [interactive browser verification](docs/framework-changes/architecture/browser-components.md#interactive-browser-verification).
 
+## Temporary working files
+
+Keep temporary scripts, configurations, logs, screenshots and reports outside the repository in `../tmp/`,
+relative to the project root. For packages under `node_modules/@itrocks/`, use the host application's root.
+Use a project subdirectory such as `../tmp/ticket/` to avoid collisions. Keep requested deliverables in their
+specified locations.
+
 ## Final coding review
 
 Once implementation is complete, make a dedicated final pass against the
